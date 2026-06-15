@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/add_student.html</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/AddStudent.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/MarkAttendanceServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/markAttendance.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/viewAttendance.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/FINALMARKATTENDANCE.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/editAttendance.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/updateAttendance.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/script.js</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/teacher_dashboard.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/LoginServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/dashboard.css</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/SaveAttendance.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/LoadStudents.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/DBConnection.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/manageTeachers.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/AddTeacherServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/DeleteTeacherServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/manageStudents.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/AddStudentServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/DeleteStudentServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/reports.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/ExportCSVServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/ExportPDFServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/StudentPDFServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/sendAlerts.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/SendAlertServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/admin_dashboard.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/settings.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/UpdateSettingsServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/govtSchemes.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/src/java/UpdateSchemeServlet.java</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/lowAttendance.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/govt_dashboard.jsp</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/index.html</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/web/login.css</file>
+            <file>file:/Users/chitranshyadav1106/NetBeansProjects/AttendanceSystem/nbproject/build-impl.xml</file>
+        </group>
+    </open-files>
+</project-private>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add Student</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+<div class="attendance-box">
+
+<h2>Add Student</h2>
+
+<form action="AddStudentServlet" method="post">
+
+<label>Roll Number</label>
+
+<input type="text"
+       name="rollNo"
+       required>
+
+<br><br>
+
+<label>Student Name</label>
+
+<input type="text"
+       name="studentName"
+       required>
+
+<br><br>
+
+<label>Select Class</label>
+
+<select name="className">
+
+<option>Class 1</option>
+<option>Class 2</option>
+<option>Class 3</option>
+<option>Class 4</option>
+<option>Class 5</option>
+<option>Class 6</option>
+<option>Class 7</option>
+<option>Class 8</option>
+<option>Class 9</option>
+<option>Class 10</option>
+<option>Class 11</option>
+<option>Class 12</option>
+
+</select>
+
+<br><br>
+
+<button class="submit-btn"
+        type="submit">
+
+Add Student
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
